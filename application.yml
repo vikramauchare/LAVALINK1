@@ -8,10 +8,13 @@ lavalink:
   plugins:
     - dependency: "com.github.topi314.lavasrc:lavasrc-plugin:4.8.2"
       repository: "https://maven.lavalink.dev/releases"
+
     - dependency: "dev.lavalink.youtube:youtube-plugin:1.18.1"
       repository: "https://maven.lavalink.dev/releases"
+
   server:
-    password: 'mayxvikram'
+    password: "mayxvikram"
+
     sources:
       youtube: false
       bandcamp: true
@@ -20,6 +23,7 @@ lavalink:
       vimeo: true
       http: true
       local: false
+
     filters:
       volume: true
       equalizer: true
@@ -31,48 +35,58 @@ lavalink:
       rotation: true
       channelMix: true
       lowPass: true
+
     bufferDurationMs: 400
     frameBufferDurationMs: 5000
     opusEncodingQuality: 10
     resamplingQuality: HIGH
     trackStuckThresholdMs: 10000
     useSeekGhosting: true
+
     youtubePlaylistLoadLimit: 6
+
     playerUpdateInterval: 5
+
     youtubeSearchEnabled: true
     soundcloudSearchEnabled: true
+
     gc-warnings: true
 
 plugins:
   youtube:
     enabled: true
+
     allowSearch: true
     allowDirectVideoIds: true
     allowDirectPlaylistIds: true
+
     clients:
-      - TVHTML5_SIMPLY
       - MUSIC
-      - ANDROID_VR
-      - WEB
+      - WEBEMBEDDED
+      - ANDROID_MUSIC
+
     oauth:
-      enabled: true
-      refreshToken: '1//05ECC3-YRNr88CgYIARAAGAUSNwF-L9IrCoQtiTfsZy4o1hTaphH7tcar5KkbYbnmDHFOTSna0XDW3rO5QIZmfn5WPZUDkkdtiww'
+      enabled: false
 
   lavasrc:
     providers:
-      - 'ytsearch:%QUERY%'
-      - 'ytmsearch:%QUERY%'
-      - 'spsearch:%QUERY%'
+      - "ytsearch:%QUERY%"
+      - "ytmsearch:%QUERY%"
+      - "spsearch:%QUERY%"
+
     sources:
       spotify: true
       applemusic: false
       deezer: false
       yandexmusic: false
       flowerytts: false
+
     spotify:
-      clientId: 'cfbeced2bbdd4e869bf8bd8eb785c799'
-      clientSecret: '60aca10739d843fdb935785a04bfcb60'
+      clientId: "cfbeced2bbdd4e869bf8bd8eb785c799"
+      clientSecret: "60aca10739d843fdb935785a04bfcb60"
+
       countryCode: US
+
       playlistLoadLimit: 6
       albumLoadLimit: 6
 
@@ -80,6 +94,7 @@ logging:
   level:
     root: INFO
     lavalink: INFO
+
   request:
     enabled: false
 
@@ -88,5 +103,5 @@ metrics:
     enabled: false
 
 sentry:
-  dsn: ''
-  environment: ''
+  dsn: ""
+  environment: ""
